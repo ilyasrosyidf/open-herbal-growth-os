@@ -1,0 +1,20 @@
+{
+  "name": "open-herbal-growth-os",
+  "version": "0.1.0",
+  "description": "Open-source digital marketing operating system for Indonesian herbal MSMEs.",
+  "main": "src/bep_calculator.js",
+  "scripts": {
+    "calc": "node src/bep_calculator.js"
+  },
+  "keywords": [
+    "msme",
+    "digital-marketing",
+    "herbal",
+    "marketplace",
+    "affiliate-marketing",
+    "indonesia",
+    "roas",
+    "bep"
+  ],
+  "license": "MIT"
+}
